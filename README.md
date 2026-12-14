@@ -1,3 +1,3 @@
 # Synthetic PR test
 
-Isolated sample for checking the review flow.
+Check reviewed revisions before completing the work.
